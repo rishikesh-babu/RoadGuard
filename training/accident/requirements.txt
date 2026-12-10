@@ -1,0 +1,15 @@
+# Road Accident Detection Packages 
+# python -m pip install -r requirements.txt
+
+--index-url https://pypi.tuna.tsinghua.edu.cn/simple
+
+genson==1.4.0 # To Generate Format 
+ultralytics==8.4.185
+opencv-python==4.10.0.84
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.15.2
+scikit-learn==1.6.1
+matplotlib==3.9.4
+PyYAML==6.0.2
+tqdm==4.67.1
