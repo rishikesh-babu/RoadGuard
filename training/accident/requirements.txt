@@ -13,3 +13,5 @@ scikit-learn==1.6.1
 matplotlib==3.9.4
 PyYAML==6.0.2
 tqdm==4.67.1
+tensorflow==2.19.1
+nbconvert

@@ -7,8 +7,11 @@ echo Road Accident Detection Setup
 echo ====================================
 
 REM Create virtual environment
-echo. 
+echo.
 call acc_venv\Scripts\deactivate.bat
+
+echo. 
+echo Creating acc_venv
 python -m venv acc_venv
 
 @REM  if errorlevel 1 (
@@ -32,22 +35,22 @@ echo.
 echo Upgrading pip
 python -m pip install --upgrade pip
 
-echo. 
-echo Checking for NVIDIA GPU...
+@REM  echo. 
+@REM  echo Checking for NVIDIA GPU...
 
-nvidia-smi >nul 2>&1
+@REM  nvidia-smi >nul 2>&1
 
-if %errorlevel% == 0 (
-    echo NVIDIA GPU detected!
-    echo Installing PyTorch with CUDA 12.4...
+@REM  if %errorlevel% == 0 (
+@REM      echo NVIDIA GPU detected!
+@REM      echo Installing PyTorch with CUDA 12.4...
 
-    python -m pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
-) else (
-    echo NVIDIA GPU not detected.
-    echo Installing CPU-based PyTorch...
+@REM      python -m pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
+@REM  ) else (
+@REM      echo NVIDIA GPU not detected.
+@REM      echo Installing CPU-based PyTorch...
 
-    python -m pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cpu
-)
+@REM      python -m pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cpu
+@REM  )
 
 
 REM Install packages in requirement.txt
