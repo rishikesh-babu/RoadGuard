@@ -1,7 +1,7 @@
 @echo off 
 
 echo. 
-jupyter nbconvert --to script --no-prompt validation/check_video.ipynb
+jupyter nbconvert --to script --no-prompt data_extraction.ipynb
 
 echo.
-jupyter nbconvert --to script --no-prompt extract_features.ipynb
+jupyter nbconvert --to script --no-prompt feature_extraction.ipynb
